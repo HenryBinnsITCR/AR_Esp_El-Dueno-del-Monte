@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 128,
+    "width": 768,
+    "height": 1024,
+    "isRotated": false,
+    "originalWidth": 1024,
+    "originalHeight": 1024
+  },
+  "imagePath": "image-targets/Esp_El dueño del monte_luminance.png",
+  "metadata": null,
+  "name": "Esp_El dueño del monte",
+  "resources": {
+    "originalImage": "Esp_El dueño del monte_original.png",
+    "croppedImage": "Esp_El dueño del monte_cropped.png",
+    "thumbnailImage": "Esp_El dueño del monte_thumbnail.png",
+    "luminanceImage": "Esp_El dueño del monte_luminance.png"
+  },
+  "created": 1796678030456,
+  "updated": 1796678030456
+}
